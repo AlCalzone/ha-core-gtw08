@@ -1,5 +1,8 @@
 # GTW-08 integration for Home Assistant core
 
+> [!IMPORTANT]
+> This repository is archived. Home Assistant no longer accepts new core integrations, so the integration moved to [AlCalzone/ha-gtw08-modbus](https://github.com/AlCalzone/ha-gtw08-modbus) as a custom integration.
+
 The `gtw08` integration for [Home Assistant core](https://github.com/home-assistant/core), staged here until it is submitted. It connects a heat pump or boiler from the BDR Thermea group (Remeha, Brötje, De Dietrich, Baxi) through a GTW-08 Modbus gateway, using the device library [gtw08-modbus](https://github.com/AlCalzone/gtw08-modbus).
 
 The layout mirrors core's, so the files copy straight across:
